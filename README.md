@@ -81,7 +81,7 @@ Six-stage pipelined spiking neural network accelerator on a Xilinx Virtex-7, eva
   </tr>
 </table>
 
-Also comfortable with DSA in C++ (Striver A2Z, ~150 problems).
+Also comfortable with DSA in C++.
 
 ## 🐍 Contribution Snake
 <picture>
