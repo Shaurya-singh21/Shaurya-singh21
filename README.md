@@ -23,7 +23,7 @@ Bare-metal ARM Cortex-M4 firmware and on-device inference — bridging raw silic
 - GSoC 2027 prep — Linux Foundation device-tree bindings → IIO integration
 - Open to embedded firmware / edge AI internships
 
----
+
 
 ## 🛠️ Featured Projects
 
@@ -151,7 +151,7 @@ All my work — bare-metal firmware, edge AI, Embedded Linux, and CUDA — lives
 
 <p align="center">Also comfortable with DSA in C++.</p>
 
----
+
 
 ## 🐍 Contribution Snake
 
@@ -165,7 +165,7 @@ All my work — bare-metal firmware, edge AI, Embedded Linux, and CUDA — lives
 
 ![3D contribution calendar](https://raw.githubusercontent.com/Shaurya-singh21/Shaurya-singh21/main/profile-3d-contrib/profile-night-green.svg)
 
----
+
 
 <div align="center">
 
